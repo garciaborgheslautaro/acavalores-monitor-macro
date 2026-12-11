@@ -4,195 +4,195 @@
       "symbol": "^GSPC",
       "name": "S&P 500",
       "type": "index",
-      "price": 7258.06982421875,
-      "prev": 7257.080078125,
-      "change_pct": 0.013638351555929351,
-      "date": "2026-12-09"
+      "price": 7046.56982421875,
+      "prev": 7258.06982421875,
+      "change_pct": -2.9139978688861072,
+      "date": "2026-12-10"
     },
     {
       "symbol": "^IXIC",
       "name": "NASDAQ",
       "type": "index",
-      "price": 24063.380859375,
-      "prev": 24026.109375,
-      "change_pct": 0.1551290880819109,
-      "date": "2026-12-09"
+      "price": 23334.33984375,
+      "prev": 24063.380859375,
+      "change_pct": -3.029669936595665,
+      "date": "2026-12-10"
     },
     {
       "symbol": "^DJI",
       "name": "Dow Jones",
       "type": "index",
-      "price": 50735.171875,
-      "prev": 50738.80078125,
-      "change_pct": -0.0071521324787420385,
-      "date": "2026-12-09"
+      "price": 49148.58984375,
+      "prev": 50735.171875,
+      "change_pct": -3.127183712236118,
+      "date": "2026-12-10"
     },
     {
       "symbol": "^VIX",
       "name": "VIX",
       "type": "index",
-      "price": 21.43000030517578,
+      "price": 26.229999542236328,
       "prev": 20.729999542236328,
-      "change_pct": 3.3767524283502124,
+      "change_pct": 26.53159730560547,
       "date": "2026-12-10"
     },
     {
       "symbol": "ES=F",
       "name": "S&P 500 Fut",
       "type": "future",
-      "price": 7212.25,
-      "prev": 7264.25,
-      "change_pct": -0.7158343944660495,
-      "date": "2026-12-10"
+      "price": 7017.75,
+      "prev": 7053.0,
+      "change_pct": -0.49978732454274777,
+      "date": "2026-12-11"
     },
     {
       "symbol": "NQ=F",
       "name": "NASDAQ Fut",
       "type": "future",
-      "price": 26572.0,
-      "prev": 26884.25,
-      "change_pct": -1.1614607065475138,
-      "date": "2026-12-10"
+      "price": 25796.5,
+      "prev": 26015.0,
+      "change_pct": -0.8399000576590429,
+      "date": "2026-12-11"
     },
     {
       "symbol": "YM=F",
       "name": "Dow Jones Fut",
       "type": "future",
-      "price": 50409.0,
-      "prev": 50793.0,
-      "change_pct": -0.7560096863741067,
-      "date": "2026-12-10"
+      "price": 49018.0,
+      "prev": 49184.0,
+      "change_pct": -0.3375081327260898,
+      "date": "2026-12-11"
     },
     {
       "symbol": "GC=F",
       "name": "Oro",
       "type": "commodity",
-      "price": 3785.800048828125,
-      "prev": 3801.800048828125,
-      "change_pct": -0.4208532746200547,
-      "date": "2026-12-10"
+      "price": 3695.10009765625,
+      "prev": 3745.800048828125,
+      "change_pct": -1.3535146166634415,
+      "date": "2026-12-11"
     },
     {
       "symbol": "CL=F",
       "name": "Petróleo WTI",
       "type": "commodity",
-      "price": 82.27999877929688,
-      "prev": 82.01000213623047,
-      "change_pct": 0.3292240410113669,
-      "date": "2026-12-10"
+      "price": 78.6500015258789,
+      "prev": 81.91000366210938,
+      "change_pct": -3.9799804547420723,
+      "date": "2026-12-11"
     },
     {
       "symbol": "BZ=F",
       "name": "Brent",
       "type": "commodity",
-      "price": 90.0999984741211,
-      "prev": 89.69999694824219,
-      "change_pct": 0.44593259697624205,
-      "date": "2026-12-10"
+      "price": 86.75,
+      "prev": 90.18000030517578,
+      "change_pct": -3.803504428441347,
+      "date": "2026-12-11"
     },
     {
       "symbol": "DX-Y.NYB",
       "name": "DXY (Dólar)",
       "type": "forex",
-      "price": 104.80000305175781,
-      "prev": 104.6500015258789,
-      "change_pct": 0.14333638193193182,
-      "date": "2026-12-10"
+      "price": 105.48100280761719,
+      "prev": 105.66999816894531,
+      "change_pct": -0.17885432440905225,
+      "date": "2026-12-11"
     },
     {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
       "type": "forex",
-      "price": 1.0864840745925903,
-      "prev": 1.0866022109985352,
-      "change_pct": -0.010872093278391413,
-      "date": "2026-12-10"
+      "price": 1.0796804428100586,
+      "prev": 1.0892059803009033,
+      "change_pct": -0.8745395878393183,
+      "date": "2026-12-11"
     },
     {
       "symbol": "USDBRL=X",
       "name": "USD/BRL",
       "type": "forex",
-      "price": 5.684199810028076,
-      "prev": 5.710700035095215,
-      "change_pct": -0.46404512414031623,
-      "date": "2026-12-10"
+      "price": 5.774199962615967,
+      "prev": 5.676599979400635,
+      "change_pct": 1.7193387515326939,
+      "date": "2026-12-11"
     },
     {
       "symbol": "^TNX",
       "name": "10yr Treasury",
       "type": "bond",
-      "price": 4.936999797821045,
-      "prev": 5.004000186920166,
-      "change_pct": -1.338936582661443,
-      "date": "2026-12-09"
+      "price": 4.928999900817871,
+      "prev": 4.936999797821045,
+      "change_pct": -0.1620396461572593,
+      "date": "2026-12-10"
     },
     {
       "symbol": "^IRX",
       "name": "3m Treasury",
       "type": "bond",
-      "price": 4.243000030517578,
-      "prev": 4.247000217437744,
-      "change_pct": -0.09418852638014148,
-      "date": "2026-12-09"
+      "price": 4.239999771118164,
+      "prev": 4.243000030517578,
+      "change_pct": -0.07071080315425024,
+      "date": "2026-12-10"
     },
     {
       "symbol": "ARGT",
       "name": "ARGT ETF",
       "type": "ar",
-      "price": 69.22000122070312,
-      "prev": 68.66000366210938,
-      "change_pct": 0.8156095670335503,
-      "date": "2026-12-09"
+      "price": 68.25,
+      "prev": 69.22000122070312,
+      "change_pct": -1.4013308344366306,
+      "date": "2026-12-10"
     }
   ],
   "fear_greed": {
     "value": 5,
     "label": "Extreme Fear",
-    "timestamp": "1796860800"
+    "timestamp": "1796947200"
   },
   "news": {
     "mercados_us": {
       "label": "Mercados EE.UU.",
       "items": [
         {
-          "title": "Wells Fargo Investment Institute expects tougher investment conditions in 2027",
-          "link": "https://www.privatebankerinternational.com/news/wells-fargo-investment-institute-expects-tougher-investment-conditions-in-2027/?.tsrc=rss",
-          "published": "Thu, 10 Dec 2026 08:52:58 +0000"
+          "title": "Global bonds surge as AI financing rout sends investors fleeing tech",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/global-bonds-surge-ai-financing-063907968.html?.tsrc=rss",
+          "published": "Fri, 11 Dec 2026 06:39:07 +0000"
         },
         {
-          "title": "2 Consumer Staples Stocks to Buy in December",
-          "link": "https://www.fool.com/investing/2026/12/10/2-consumer-staples-stocks-to-buy-in-december/?.tsrc=rss",
-          "published": "Thu, 10 Dec 2026 07:31:02 +0000"
+          "title": "Asian chip stocks tumble as fresh AI fears deepen technology selloff",
+          "link": "https://finance.yahoo.com/technology/ai/articles/asian-chip-stocks-tumble-fresh-055042532.html?.tsrc=rss",
+          "published": "Fri, 11 Dec 2026 05:50:42 +0000"
         },
         {
-          "title": "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus",
-          "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-dow-s-and-p-500-futures-slip-as-fed-delivers-rate-hike-cpi-looms/cN5ZpjUR9Dj?.tsrc=rss",
-          "published": "Thu, 10 Dec 2026 04:24:57 +0000"
+          "title": "Take-Two Stock Fell 6% Before GTA 6 Won GOTY: Will It Rebound?",
+          "link": "https://beincrypto.com/take-two-stock-gta-6-goty/?.tsrc=rss",
+          "published": "Fri, 11 Dec 2026 04:48:28 +0000"
         },
         {
-          "title": "The S&P 500 Has Fallen 2 Decembers in a Row. A Third Would Be a First.",
-          "link": "https://www.fool.com/investing/2026/12/09/the-s-and-p-500-has-fallen-2-decembers-in-a-row-a-third-would-be-a-first/?.tsrc=rss",
-          "published": "Thu, 10 Dec 2026 02:41:02 +0000"
+          "title": "Kospi Sidecar Triggers as Index Falls Over 4%: Will Wall Street's Drop Spread?",
+          "link": "https://beincrypto.com/kospi-sidecar-ai-funding-fed-fears/?.tsrc=rss",
+          "published": "Fri, 11 Dec 2026 04:31:55 +0000"
         },
         {
-          "title": "Review & Preview: Hawkish Hike",
-          "link": "https://finance.yahoo.com/m/650c0912-ef0e-3f66-b2be-d4066b29cd53/review-%26-preview%3A-hawkish-hike.html?.tsrc=rss",
-          "published": "Thu, 10 Dec 2026 00:55:00 +0000"
+          "title": "Morgan Stanley’s Mike Wilson Says New ‘Cyclical Bull’ Began in November, Sees S&P 500 Hitting 8,700 as Early as June 2027",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-mike-wilson-says-043005391.html?.tsrc=rss",
+          "published": "Fri, 11 Dec 2026 04:30:05 +0000"
         },
         {
-          "title": "Warren Buffett Wrote That \"Widespread Fear Is Your Friend as an Investor.\" History Says What the Stock Market Did After Its Other 24 Corrections Since 1950.",
-          "link": "https://www.fool.com/investing/2026/12/09/warren-buffett-wrote-that-widespread-fear-is-your-friend-as-an-investor-history-says-what-the-stock-market-did-after-its-other-24-corrections-since-1950/?.tsrc=rss",
-          "published": "Wed, 09 Dec 2026 22:43:01 +0000"
+          "title": "Dow Jones Futures Fall After Market Sell-Off; Nvidia Nears Lows As Recent Buys Buckle",
+          "link": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures-fall-after.html?.tsrc=rss",
+          "published": "Fri, 11 Dec 2026 04:04:11 +0000"
         },
         {
-          "title": "BC-Select Stock Indices",
-          "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223013103.html?.tsrc=rss",
-          "published": "Wed, 09 Dec 2026 22:30:13 +0000"
+          "title": "The Stock Market Is Closing In on a Streak Seen Only 5 Times in 98 Years. History Says What the Following Year Brought.",
+          "link": "https://www.fool.com/investing/2026/12/10/the-stock-market-is-closing-in-on-a-streak-seen-only-5-times-in-98-years-history-says-what-the-following-year-brought/?.tsrc=rss",
+          "published": "Fri, 11 Dec 2026 02:59:02 +0000"
         },
         {
-          "title": "Update: US Equity Indexes Mixed; Treasury Yields Fall as Fed Signals Additional 2027 Rate Increases",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-treasury-222717979.html?.tsrc=rss",
-          "published": "Wed, 09 Dec 2026 22:27:17 +0000"
+          "title": "Nasdaq, Dow, S&P 500 Futures Extend Selloff Despite Cooler Inflation, Nvidia-Led Tech Rout Deepens — Trump Slams Fed’s ‘INSANE’ Rate Policy",
+          "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-dow-s-and-p-500-futures-extend-selloff-despite-cooler-inflation-nvidia-led-tech-rout-deepens-trump-slams-fed-s-insane-rate-policy/cN5FHPvR9Uj?.tsrc=rss",
+          "published": "Fri, 11 Dec 2026 02:49:05 +0000"
         }
       ]
     },
@@ -200,14 +200,34 @@
       "label": "Economía Global",
       "items": [
         {
-          "title": "Watch: Bessent offers economic outlook amid stock market jitters",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLVRzWHg3ZEJrNzFwblVCd0dSUzA0Znp4NlpYTUtkTkplbmtyLTJqNFZzeklIa05YNDdTUGpaZ1N2Y2lqS2k5a2UtUWw5bGpYaWpRVTVJNFk1Ym5LTF9nbTN2NGVlUDZ5YnZyX0tVZkVKOG9FS2w5ZDJZVEx4Qk12YWFWeV9pd1JCTzVDVV8wRWp6RXg4MW1TVEFUS24yVDFpaS1INkF2Z3hnNGNhcWM40gG0AUFVX3lxTFBmd2NYREJHVTl1UzBGVFY0SlQwVGFsaG1PRy0wNEVRdmhWckFEaFN2QnUzOXJPeUhVNTA2dDZrSnFEUUxyQ2d3cFBHZlBWelpPWEhjcDliRmc3akNXakVnV1c2bERmZDAtQTRVYWdrSk1tN2JoSWFzeTloNUFKUk9HZzREZDVwS1d0eDV1ZmVWeVc3M2dOMlc5VW9xdkVTZ1pRMWNIdlpGV2F5d2NrajZaeDY3Nw?oc=5",
-          "published": "Tue, 08 Dec 2026 13:56:00 GMT"
+          "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn’t caught on to yet",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNN3JiOGp6ZFN0djVCajNTSHhIQ2g0dVRmdFlHeEdzTE5VT2ZndUtsNXF2alVQSGNnSnlrWk1jSnJjRjNCYnB1Y0ppbmpwYWFVdk54dlZtQXRnc0FyVThmRmEtbno5ZnRROTZEaFptNnhKUC1VS2VKNGJpRDJ3WnZ1MVFqdjdkUmRLZjYzdWV1ZmUtV0dfQkljUUM1bWpOSTVyZ1RRalhVTWJBekVTV1BxOVB5QzZlTjVLTXg5Uk4yMDZfMU5fU1FLOGJULXNjRXgtcjR4X3JNWmRBRUVjNTVXZ2FuQmZXSWdPaDVz?oc=5",
+          "published": "Wed, 09 Dec 2026 21:03:00 GMT"
         },
         {
-          "title": "Stock Market News Dec. 9, 2026: Warsh Defends Fed Inflation Record After Rate Hike",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xOGJGRHBlR3l6cHd2MnlQLXFUbDV5d0t4VmNtSUpjS0h3dTNBNVU1Y1R2djZtaVY0YmdvT2tmRkk3bUpsaGk3VXY5OFZmM2pBWHJFNWw1azJNOWZFZ1FlWFZ1S3p2aHRjUG0zUlFCd0dPNXVnTGVieHdR?oc=5",
-          "published": "Thu, 10 Dec 2026 01:10:00 GMT"
+          "title": "Stock Market News, Dec. 10, 2026: Stocks Slide After CPI Data Cements Fed-Hike Expectations",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVUJyRHhaNkN2MERKeEVXTjA4dEVhTEFNazhzNlN0OWs0NVp1YUpxR3A2Y3FZUHNzYVA5RnNkX3UwR3dEWE04ZjMxWm5MWU53NVUweFY4SDFGaXdyQXhLYk9MdlJCTHBPWWlTcEtURmUtVVE1aGlPUXduVE45SEFrakhtWQ?oc=5",
+          "published": "Fri, 11 Dec 2026 04:57:00 GMT"
+        },
+        {
+          "title": "Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane'",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbjJ1bTliMkNhTktGaFdRaHE5eU45eEsxUGc4RWxfd05KRGpKNUZ3WHNQdldheXFRU3Uxbkp0UGkwbHlkUkprUk1JbzhoNG1JSVhfMDFuUUhSR3kyQUhwanRBd0FPWU1XQ0ZhQmxPaVQydndFT0pKTGtncXFDNDNNYzhFOXFwX2d2N0xadUtZeERoN2ExUU5lNkNHWFhaZElXOEE3T3ppa1FFQ2R5NUVqTVNoWEMxOXk0eTJJbUp5dl9xMmxQODg3d0hoR2hHWGFlZGlwNTI0UmVaU2c?oc=5",
+          "published": "Thu, 10 Dec 2026 22:12:59 GMT"
+        },
+        {
+          "title": "Stock Market News From Dec. 10, 2026: Economic Fears Stoke Vicious Selloff–and No Sector is Safe",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RcVVla3Z3VDRmNFlaUHEyZy1BYUpoa0lVOEJZRjQzYnBCMXNFVWktLWxIbUxidmxDYkNOdjlZOUkyQW05X1RXNmVZSWJTTkJERlliVGdpZUF4Ny1PTFRJU2tUVnltVFBobllpeVlseHNwVUVqaGc?oc=5",
+          "published": "Fri, 11 Dec 2026 00:35:00 GMT"
+        },
+        {
+          "title": "2027 US Stock Market Outlook: The Year AI Makes It or Breaks It",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjFDUVNnUktSUXpINmwzZUdGb0pCSjJJN0VBanAyUFpjUUcxT2hyUEdSN1dxSW9WSW1hZG1YQUp4T3NrLVY2UXQzS2ZlX2Q4bWROejNSbm1zVzMwWTZPZ05vbEdUWkk0NDFPWGo5UWF1bjVUeENrQXgxVk11Ym5iUnlhT3RYbXR6a2I3M3lCQU9DMmhqdHpUeW94d2g0cVpEbUo2VWx3?oc=5",
+          "published": "Thu, 10 Dec 2026 09:54:55 GMT"
+        },
+        {
+          "title": "Stock Market Swings Won't Sink The Economy In 2027 — Here's Why",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdjhTS1RLZUZESXp6azY1T0FDRXM3MVJ5ZWhVMVVlYkxNRERQazZ6R3JCR2szZEo2MHZzaS14UDJwYTBaRGhpUFBjakx0RUx0dnJTaTR4cDl4VTJXN1NHYVp6RFFySkpwMFgwbllBSVNGRVdJWmt4OEJ1T3YyMzVkenRlcU9iZmZta2pSMDA4TmFXT0pLOFU1Vlo2c2FpZDhuTm5pZC1KU0VtOVNDVzh2OUxkank?oc=5",
+          "published": "Thu, 10 Dec 2026 12:30:00 GMT"
         },
         {
           "title": "Stock markets are tuning out Trump on tariffs",
@@ -215,29 +235,9 @@
           "published": "Mon, 07 Dec 2026 21:49:59 GMT"
         },
         {
-          "title": "Fed rate hikes could crush stocks: Barclays warns inflation fight may get much uglier",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYm9GVzlzRmdldVlvTVVDSDkxZU51Y3d5bEFKaE1rNFNFakFjLXhxRWY1R3ktMzBlYUZ2SmFaZlloVnBEcC0tcG1DNUF5cXhzVHg1c2U3akJLZGlnZTlYU21zV1EwY1AyMkRUcXBFU3RSa1VVbU1xbENYZzlUSjRUMHlCZ2JYWkszR0tTMXNrYjROSTE2eEI2eXYtdGlDaklfWjJVZHNvZXBEUUhoQ29KQTZyOGhsQlotRVRXMjFTeUZsTUdHR2kyNnByY2xULUgySWpqQnRPdlg?oc=5",
-          "published": "Wed, 09 Dec 2026 12:15:47 GMT"
-        },
-        {
-          "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn’t caught on to yet",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNN3JiOGp6ZFN0djVCajNTSHhIQ2g0dVRmdFlHeEdzTE5VT2ZndUtsNXF2alVQSGNnSnlrWk1jSnJjRjNCYnB1Y0ppbmpwYWFVdk54dlZtQXRnc0FyVThmRmEtbno5ZnRROTZEaFptNnhKUC1VS2VKNGJpRDJ3WnZ1MVFqdjdkUmRLZjYzdWV1ZmUtV0dfQkljUUM1bWpOSTVyZ1RRalhVTWJBekVTV1BxOVB5QzZlTjVLTXg5Uk4yMDZfMU5fU1FLOGJULXNjRXgtcjR4X3JNWmRBRUVjNTVXZ2FuQmZXSWdPaDVz?oc=5",
-          "published": "Wed, 09 Dec 2026 21:03:00 GMT"
-        },
-        {
-          "title": "Chinese Stocks Seek Fresh Catalyst From Key Economic Meeting",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcUVIOXdhQ2JCcUFJSmF0QUVibS1NXzU1SFZaRmVsSE5GUU1rWEN5NGNrMWlfT1JNclNGT1FkNndwc2JxcHVfS3hsNjVoZ0hra08yX1F2S3lnR0l6Zjk2d0loRGdpSE5sMEx2elByNnRtZGYyVXFqZDRhRktYUnRRM0lJZFhKMW4yQ1V5Z3hjbE1Ba2w2ZS1FZTcta0t2M01JcTYzZWtOM2dZNWJYamhHcA?oc=5",
-          "published": "Wed, 09 Dec 2026 00:00:00 GMT"
-        },
-        {
-          "title": "The Stock Market is Not the Economy, but it Does Fit in With the Economy",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFpGNnRYRWc0MnZtQm9DVk5RTnJncDQtZzduTU5GUENVM0ZkMlZLaEthb1pGa1c5M0FOeVFmRlcyaE1JMTlBdFVXbmJmUHk5bGtmanNoNXhHdlpISFVLd05MRzl2QkFLOTUycFNzTUUxWV9KeE1YT2RYSWZEWkttZUh0Mngxa2QwZWgzRnpfMHBMblhTUGZGUGF2TXZrY0dIdS1XXw?oc=5",
-          "published": "Tue, 08 Dec 2026 14:40:59 GMT"
-        },
-        {
-          "title": "Foreign investors return to India but its economy faces fresh challenges",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SR1FIckk2T1V1Z3RsYktMdlhOblRMcThzMW5GUXF2ZGVNZUZZY1Z5ZTdid3BDdWVkcjVoQjh3UDA3d3RCeEQ2QXpBQ1lCaVViYV9xQXVaM3ROT2s?oc=5",
-          "published": "Tue, 08 Dec 2026 00:20:08 GMT"
+          "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX09WWkdhakVZYkJsdFl0b29kNEdyM0ZheGhmNVJVNkNXam80X1BoSG5YWlI2bU45RERFU2MyRzA4dmluMDFJQWg2ZEplSHVSZ1lSUF9oX1B4UlAzcjc1QWN6ZXRFb2Vxa3V1UFptS1VFVEhoSHY4OXVibDIzTkdlNmNmNkRCR2Q5NHJjaXFINnUxSW5Uc2FES2M0WklIMG4tWlpnaFVwVDFGUEx5T0HSAbMBQVVfeXFMTl9NTnhZVTY4N3ExQkhMVWxkdTk0UzFzb0lPbnRZMVprRGZkdFBNc1lRMDI3cEVqeWFLZkZRWjE2WlZkcWoweEZ1YzBmNGxDcjhSNHZYejQwd3JqRjhkTXc4dWFac3JkY3Q5ZXVKZWwyNl90MDFIVWVGeV9PNzdRa1NCM3hoeUVxcFVXZ2hmQ2tKRlFNZ0pYdGxnZUJpa203OWp2TUljZ002RndJenVSYktDcFE?oc=5",
+          "published": "Wed, 09 Dec 2026 22:56:49 GMT"
         }
       ]
     },
@@ -250,11 +250,6 @@
           "published": "Fri, 04 Dec 2026 21:40:09 GMT"
         },
         {
-          "title": "El mercado descuenta una economía estancada para este año y un dólar arriba de $2.000 en 2027",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdWVLU0hZUU9RTk1MT2hNOGdobUJNSjZ2czJQSFlSQXR1ZHF5VlZrYVdiT21aZXcxUVV3SktxX2N6Qmpnb1RHNkYzVDFPY1ZLMEQ1S0VzZEdGQ1E4R0FKYlpzaWM4dU1IdGlsTHU1UmJjRjZaLTBVaWpjUGNoa1Zmb3RXTlpLaE9JSy05VmhKU0d0Y2tuTUJEVDF4RGJiWGRYbFpRMzNJdXNKWElRX01GM2g4MlJ3SC0xTW4xOXFKQ2hNS3FXUjVVSENhSHB6ZHFRWVdJ?oc=5",
-          "published": "Fri, 04 Dec 2026 22:40:20 GMT"
-        },
-        {
           "title": "Bajó el dólar: el mercado cree que el Gobierno salió a intervenir y Caputo le da más \"poder de fuego\" al BCRA para controlarlo",
           "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcm5pYlpjV3ltNmxyVmhBN0dVcUdaUVp2dWp6RWdiZGhsMU9Zd0JvcGlzcF91LW9fXzRMOHRmeHp4dzBYc0JEbGZlRkppaTJkRlMzc2ZCU1c3WG0zYjN5WDYxZ2haazgyQzhHNG03M3RFQ3Y0Z1JNaGhuZkNQN0liaVlDR3U2WHd5Vjh1UFZoeE5xcXg0RHlBcjZjNlRnUldPcmZmc2hCa2RKcmhmZ0JQUnBWRDg1VWJJeXlUaFpfOHRNOUhjeUM0cnB2Z2hQOTRHMUdUVg?oc=5",
           "published": "Thu, 26 Nov 2026 08:00:00 GMT"
@@ -265,19 +260,24 @@
           "published": "Thu, 26 Nov 2026 14:18:29 GMT"
         },
         {
+          "title": "El mercado descuenta una economía estancada para este año y un dólar arriba de $2.000 en 2027",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdWVLU0hZUU9RTk1MT2hNOGdobUJNSjZ2czJQSFlSQXR1ZHF5VlZrYVdiT21aZXcxUVV3SktxX2N6Qmpnb1RHNkYzVDFPY1ZLMEQ1S0VzZEdGQ1E4R0FKYlpzaWM4dU1IdGlsTHU1UmJjRjZaLTBVaWpjUGNoa1Zmb3RXTlpLaE9JSy05VmhKU0d0Y2tuTUJEVDF4RGJiWGRYbFpRMzNJdXNKWElRX01GM2g4MlJ3SC0xTW4xOXFKQ2hNS3FXUjVVSENhSHB6ZHFRWVdJ?oc=5",
+          "published": "Fri, 04 Dec 2026 22:40:20 GMT"
+        },
+        {
           "title": "Recesión técnica, pico del riesgo país, dólar en alza y acciones en rojo: por qué se complicó el frente económico de la Argentina",
           "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPSHJITV9QaHozdHNsOWU1d2pEcnkzRWtoUEhlQm40eWlwd1FaTmp5TDl1cTJMbGNFRUlDbjl0OVJDc05FY0REUlh5UHI5U2UtdlI2T2dIZm9Tam1uOFJTanE1djZWcVA0dkxESzVHSjZrQVNJSkxRYTBwVGNsWDdtUTZ0SlNkT1ZIeHJscDNjVlFOdVFRbFJYLVlOUmduVlRoLWU0VjNQYkQxd3QtRDFFaXJtMHJTV3NUbjYtQ3JoRmh6N3Y4X1pIeU1yLXN4RGpDTDJEWk82U2FlTVlMOGZIQVVnQlBFdVB0SkxiM2UyWWdONmJyNXNua1pidTRVVEly0gGbAkFVX3lxTE8yWUk1dlByYUlPQXJNell6MEJ4SGszTzBPT1B3cWRoM1Z2Wmk3dURiY0lhSFZmV0p2RjBldjRQWGFkUlplTWNMT2JiUXBPd2lvVWpQQjZOVUFXZjU3MEY3QU5PMEVBeW5LYmt6NGtHWHBoSUVPdHcxX1F0a1pfY2F6amRNbWJ0bkNDQU5tMFlMMi1TOXdDeGFtZThvbTFtTll3Y3p0d213MExSWEJBZHQ4Y2dUVXdIQ0oxSnlhUU0wbHcwSkY1dDE2Ri1lai1wSTlGR2loRkY0R2dYa1FBUU10V01TckNIZ1YxcTJwTnZMSXdCS1pGOHdWT0FGOTZkcGdmSWZKUVViVU5vbDU4VEdMXzNDNF9qRkNsek0?oc=5",
-          "published": "Wed, 25 Nov 2026 08:00:00 GMT"
+          "published": "Thu, 26 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Dólar, deuda y caída de la actividad: qué mira el mercado de cara a las elecciones de 2027",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVXhocXo2NGs0bTVEVVRuZDBJa0RzTzhEVVgtYnhOaWZmS09hV09FWm1vTy1abm5Uc0lDNUZ5YkNoeGxkSENoRXFIMWFZWU03TGs3TFZZcGN6NFVHWlo4WjJyMGtuSmQwMDBXcVlSSDdfaVB3V0otWjFkUVlELUcxQVRRXzlqdmlESnNaQ25VLThLZjFDU3pndk9PSVFwZHV3UlNCM0Z2OEd5ZVdOZ2E3elhVUC1BVUxvRGRrM1lXUWZDbWd2YXlDQnAwZ3hZdWZ6cGFxa2FXSVRkTzFxR1Ewdm1NVjdUS0xPQU5pUdIB-wFBVV95cUxNTXhyMHFfbVJMZ0NWMnQ2NGtRSDZnNEllZEk5bktUNldWcnlyb1IxNXV5dFhnVHo4bVhzSlRfNENrYmZTTXFmYU9haV9zQy1pdEczc1UwcGIxT3BfTDRfMEk3VGFkYzlNcVVFbEVfUXk1UWFPbDBmYkM1cW9vYkt1Ym9RaTVqV3dPTVJkb1FEcjl5OTdjNHRxSDNJUlFaeDhScWdJa25FOVJRbFd4Mnprc1pZNW5kYmQ2RjIyTzg1WE52NDNqcFFoSGFwc3VNeDE0U3ZyQUY0aFYtaEN1QXdMMEJjdnRaMWgtcEJnMVlZaEFFRWpjV2xiSVE3Zw?oc=5",
+          "published": "Sat, 28 Nov 2026 08:00:00 GMT"
         },
         {
           "title": "Dólar en Argentina: las claves que mira el mercado para diciembre",
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY1NVTndDcFh4MEtpU0Q1bmpDcHB6dkdnRE1xcjVLOW84alFJd0ZpNE1YSUhpeE5XblJJNzdWUDdGWlY3aTE5elZsTGdIWF9TUmdwSm9MQVlNSnI3VWx0eFQyYjZZZUszUVhlRXBjM2cxTUF5cjhQZ3RENksya3ZyUzc4d1M4Q1RjUlZvQXJsdk5Oa2czUjE2M21rV0ZsTE9LckFhR2FOLXRzZ1MyVGE3LWFMY04xVWhWeHRnc9IB0AFBVV95cUxOWmM0UkVPbEY1WV94dTJHMDhLYmtsY0x2UUpnWS1PQzdtV3c5Q3pPc3h3c1dqNmMwYUxRVHk5d0RRbU1yMnV0MmtwOFBMaUVnWHFYaXVELXo2MGQ2OTFfcmdHSEc0Qi1IbXI2V1hRSVFiZW5XeDBEZFFZUTdjOWdfdEZlTjY0cm5ndWV0cW04OGpqYTd1OUNWc0JDS1JPZzN4b29CT0dQU1lYdFdXTnFWM2phX3BMUHZYdXdEYmZpUXk4dHE5cDJBMWtYLUVkVU9f?oc=5",
           "published": "Wed, 02 Dec 2026 09:15:00 GMT"
-        },
-        {
-          "title": "Siete señales generan incertidumbre en el mercado argentino: dólar y riesgo país en alza",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRUNVZm0zMkIyV3c0WDdFZWp0MFVyUnlqa2ZnNU1PM3VrX2FRSENDRDB0S1pyNFRRb2pPMm55N2YxeWFOVDN2cU9IR3BYbTFFMU1kT01TcDVXVlN6TmpPWVBmam93U25Ldk5UM3NYb2xMWXBwTGc3NmJZNFpweUR5Z1R3aWRoOEludnk5NXZmcFRpSUhCdXJBbHBMWVJmR0hEWmlaQ0ViZ2VJQTdNN05Yc3hmNU9rQmhpUi1jbFl2Q1I?oc=5",
-          "published": "Fri, 20 Nov 2026 08:00:00 GMT"
         },
         {
           "title": "Dólar, comercio y mercado: el impacto en la Argentina de las elecciones en Brasil",
@@ -287,6 +287,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-10 10:08",
-  "updated_date": "2026-12-10"
+  "updated_at": "2026-12-11 07:31",
+  "updated_date": "2026-12-11"
 }
