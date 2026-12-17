@@ -40,81 +40,81 @@
       "symbol": "ES=F",
       "name": "S&P 500 Fut",
       "type": "future",
-      "price": 7041.0,
+      "price": 7060.0,
       "prev": 6899.0,
-      "change_pct": 2.05826931439339,
+      "change_pct": 2.3336715466009563,
       "date": "2026-12-16"
     },
     {
       "symbol": "NQ=F",
       "name": "NASDAQ Fut",
       "type": "future",
-      "price": 26564.0,
+      "price": 26683.75,
       "prev": 25748.5,
-      "change_pct": 3.1671747868807896,
+      "change_pct": 3.6322504223547005,
       "date": "2026-12-16"
     },
     {
       "symbol": "YM=F",
       "name": "Dow Jones Fut",
       "type": "future",
-      "price": 48347.0,
+      "price": 48454.0,
       "prev": 47757.0,
-      "change_pct": 1.235420985405281,
+      "change_pct": 1.459471909877086,
       "date": "2026-12-16"
     },
     {
       "symbol": "GC=F",
       "name": "Oro",
       "type": "commodity",
-      "price": 3676.5,
+      "price": 3687.5,
       "prev": 3738.10009765625,
-      "change_pct": -1.647898559347638,
+      "change_pct": -1.3536314259742732,
       "date": "2026-12-16"
     },
     {
       "symbol": "CL=F",
       "name": "Petróleo WTI",
       "type": "commodity",
-      "price": 78.72000122070312,
+      "price": 79.1500015258789,
       "prev": 76.08000183105469,
-      "change_pct": 3.470030659976707,
+      "change_pct": 4.0352255795702305,
       "date": "2026-12-16"
     },
     {
       "symbol": "BZ=F",
       "name": "Brent",
       "type": "commodity",
-      "price": 84.88999938964844,
+      "price": 85.41999816894531,
       "prev": 83.16999816894531,
-      "change_pct": 2.0680548978842626,
+      "change_pct": 2.705302452249089,
       "date": "2026-12-16"
     },
     {
       "symbol": "DX-Y.NYB",
       "name": "DXY (Dólar)",
       "type": "forex",
-      "price": 106.55799865722656,
+      "price": 106.51300048828125,
       "prev": 105.72000122070312,
-      "change_pct": 0.7926574222923227,
+      "change_pct": 0.7500938880265848,
       "date": "2026-12-16"
     },
     {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
       "type": "forex",
-      "price": 1.067463755607605,
-      "prev": 1.0743216276168823,
-      "change_pct": -0.6383444057148735,
-      "date": "2026-12-16"
+      "price": 1.0680338144302368,
+      "prev": 1.0759629011154175,
+      "change_pct": -0.7369293752564168,
+      "date": "2026-12-17"
     },
     {
       "symbol": "USDBRL=X",
       "name": "USD/BRL",
       "type": "forex",
-      "price": 5.761300086975098,
-      "prev": 5.769400119781494,
-      "change_pct": -0.14039644743348567,
+      "price": 5.781199932098389,
+      "prev": null,
+      "change_pct": null,
       "date": "2026-12-16"
     },
     {
@@ -139,71 +139,66 @@
       "symbol": "ARGT",
       "name": "ARGT ETF",
       "type": "ar",
-      "price": 69.51000213623047,
+      "price": NaN,
       "prev": 69.5999984741211,
-      "change_pct": -0.12930508601101154,
+      "change_pct": NaN,
       "date": "2026-12-16"
     }
   ],
   "fear_greed": {
-    "value": 6,
+    "value": 8,
     "label": "Extreme Fear",
-    "timestamp": "1797379200"
+    "timestamp": "1797465600"
   },
   "news": {
     "mercados_us": {
       "label": "Mercados EE.UU.",
       "items": [
         {
+          "title": "4 Financial Stocks to Buy That Are Up More Than 10% Since the Stock Market Peaked in October",
+          "link": "https://www.fool.com/investing/2026/12/16/4-financial-stocks-to-buy-that-are-up-more-than-10-since-the-stock-market-peaked-in-october/?.tsrc=rss",
+          "published": "Thu, 17 Dec 2026 01:20:02 +0000"
+        },
+        {
+          "title": "‘The Second Fat Pitch Is Here,’ Morgan Stanley’s Mike Wilson Just Said, and the Stock Market Just Threw Him a Curve. Here’s What Buying the Last 21 Broken Lows Did to a 61-Year-Old’s $600,000",
+          "link": "https://247wallst.com/investing/2026/12/16/the-second-fat-pitch-is-here-morgan-stanleys-mike-wilson-just-said-and-the-stock-market-just-threw-him-a-curve-heres-what-buying-the-last-21-broken-lows-did-to-a-61-year-olds-600000/?.tsrc=rss",
+          "published": "Thu, 17 Dec 2026 01:17:00 +0000"
+        },
+        {
+          "title": "U.S. stock futures upbeat after tech rebound boosts Wall St",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-upbeat-tech-004548022.html?.tsrc=rss",
+          "published": "Thu, 17 Dec 2026 00:45:48 +0000"
+        },
+        {
+          "title": "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks — META, ANT, NVDA, AVGO In Focus",
+          "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-gain-amid-uptick-in-chipmaker-stocks-meta-ant-nvda-avgo-in-focus/cNdTUWSRac5?.tsrc=rss",
+          "published": "Thu, 17 Dec 2026 00:34:19 +0000"
+        },
+        {
+          "title": "The S&P 500 Is Fighting to Stay Positive for 2026 and Joe Terranova Sees One Source of Selling Pressure Fading",
+          "link": "https://247wallst.com/investing/2026/12/16/the-sp-500-is-fighting-to-stay-positive-for-2026-and-joe-terranova-sees-one-source-of-selling-pressure-fading/?.tsrc=rss",
+          "published": "Thu, 17 Dec 2026 00:07:49 +0000"
+        },
+        {
+          "title": "The Stock Market Is Sending a Warning Seen Only 2 Times in 155 Years. History Is Clear About Where the S&P 500 Could Be Headed in 2027.",
+          "link": "https://www.fool.com/investing/2026/12/16/the-stock-market-is-sending-a-warning-seen-only-2-times-in-155-years-history-is-clear-about-where-the-s-and-p-500-could-be-headed-in-2027/?.tsrc=rss",
+          "published": "Wed, 16 Dec 2026 23:20:02 +0000"
+        },
+        {
           "title": "BC-Select Stock Indices",
           "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223013166.html?.tsrc=rss",
           "published": "Wed, 16 Dec 2026 22:30:13 +0000"
         },
         {
-          "title": "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes",
-          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/?.tsrc=rss",
-          "published": "Wed, 16 Dec 2026 22:15:36 +0000"
-        },
-        {
-          "title": "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
-          "link": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures%3A-ai-leads.html?.tsrc=rss",
-          "published": "Wed, 16 Dec 2026 22:14:10 +0000"
-        },
-        {
-          "title": "Stock Market Today: Dow Snaps Five-Day Slide; Crypto And Homebuilder Plays Stumble",
-          "link": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow-snaps.html?.tsrc=rss",
-          "published": "Wed, 16 Dec 2026 21:50:03 +0000"
-        },
-        {
-          "title": "Update: Dow Ends 5-Day Losing Streak in Tech-Led Wall Street Rebound",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/dow-ends-5-day-losing-214227913.html?.tsrc=rss",
-          "published": "Wed, 16 Dec 2026 21:42:27 +0000"
-        },
-        {
-          "title": "The Smartest Consumer Stocks to Buy While Tech Stocks Stumble",
-          "link": "https://www.fool.com/investing/2026/12/16/the-smartest-consumer-stocks-to-buy-while-tech-stocks-stumble/?.tsrc=rss",
-          "published": "Wed, 16 Dec 2026 21:39:01 +0000"
-        },
-        {
-          "title": "How major US stock indexes fared Wednesday 12/16/2026",
-          "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html?.tsrc=rss",
-          "published": "Wed, 16 Dec 2026 21:20:30 +0000"
-        },
-        {
-          "title": "AN2 Therapeutics, Inc. Reports Inducement Grant under Listing Rule 5635(c)(4)",
-          "link": "https://finance.yahoo.com/healthcare/articles/an2-therapeutics-inc-reports-inducement-220000687.html?.tsrc=rss",
-          "published": "Wed, 16 Dec 2026 22:00:00 +0000"
+          "title": "Tom Lee Says 'Sellers Have Already Sold' After Rare 50-Year Signal, Predicts 2027 Will Be 'Really Easy' for Stocks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/tom-lee-says-sellers-already-223007099.html?.tsrc=rss",
+          "published": "Wed, 16 Dec 2026 22:30:07 +0000"
         }
       ]
     },
     "noticias_us": {
       "label": "Economía Global",
       "items": [
-        {
-          "title": "The Vast Shadow Stock Market That Most People Can’t Partake In",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQczI5MmpUeHRSNEhYN1Ixd0dmOENoWmE2Z3NudTA3enFyWUQ1NmZ3RmxYS1UyeHFySE5TbmdYNEhfdkNEenVmclVoODc2bmNMWnR5OUZyQjBrTlkzb21udDE1TzVkMVU4NUZoYURQYzJ4Zl9WNlZ4VkdmN1pqd2ZoeExKSjI?oc=5",
-          "published": "Tue, 15 Dec 2026 08:00:00 GMT"
-        },
         {
           "title": "Stocks See a Rebound, Bonds See Recession. Both Could Be Wrong.",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN0FhenJBdnlqbkNRTTBxb3hacFNaRXVtVjN4V3oyOXhpSS1tX0VBdHVMaXQ1bWFXUmRKZTlSV01QRW5oeTVnZENOVlpJZDZtQXpXMEZCU2J5WmxHNGh5Rl83NjZlM3ZwVENuTzctVDBlU2hobzJiekx4V25iQTY0cA?oc=5",
@@ -212,7 +207,7 @@
         {
           "title": "Stock Gains Are Evaporating as Concerns Mount on Economic Growth",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdEdhZHJZbXdkWnBHQVhxYmtxdk1vLWdVWm1NMzhQdkNsZmFiMHN3ZUlxTmtkVWJvbDE2LVJYbzJ4QzZKbUVuTzFic19IT1dQNE0tb28zVWk4YUZYMTJxTHFxZ29CbTdTY2ZxbHp3X0tKT05LOFFncHpZeHptbDJJMGwwZ2Q1aDM2NWEtNy1vUl9adnVJMV85U1RQVUxZYndPRGNPQkdyZGJMaTROdUYzWEk0RHdZZDFmd1E?oc=5",
-          "published": "Wed, 16 Dec 2026 20:18:35 GMT"
+          "published": "Wed, 16 Dec 2026 23:18:38 GMT"
         },
         {
           "title": "AI-driven stock market boom powers consumer spending amid stubborn inflation - ABC News",
@@ -233,6 +228,11 @@
           "title": "Hargreaves Lansdown may face class action over cyber-attack; markets hit by AI and rate rise fears – as it happened",
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdlRCTnp5VjRqT3piMXUzM19RRTJqbGNieFJnejVJQ09ENEZjZlUwdjI1eFpPQmhxLU80T3FpTVpFc2ZBdXRHb2Q1d085RmN2NVF6TDJ5UEVwZEVRQ1BWRnVGVzFTLVBBWGZZbmR2V1M4RXo3eEVwRjJqVEhJdlNneXFRN0hvNVlzX1kxOGZkTzVmTlVUMnNubF9LMEVCalBVSWtYZnBQMkc5ckk5ZUxVb2V0VQ?oc=5",
           "published": "Fri, 11 Dec 2026 06:37:00 GMT"
+        },
+        {
+          "title": "Bank stocks trading lower can be worrying sign for markets, economy - report",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYzRHNDBZUTNwNHUwZlZNdmJQVDB2S0ZpN3ZDOGE0bUVtMTFsUkNNU05fVVA2eUdTc1BIdWlZMGsybFpicFAwelV1a3hrV0xZVU52NTY0emlnWnNmUHdkOHJxVkpmODJUZERkNlJSb2txUl9IcVJjS1czLXp6ZllSSDc4R0x4dw?oc=5",
+          "published": "Mon, 14 Dec 2026 14:38:34 GMT"
         },
         {
           "title": "As 2027 nears, fears of an AI bubble burst have waned but not gone",
@@ -270,9 +270,9 @@
           "published": "Thu, 26 Nov 2026 14:18:29 GMT"
         },
         {
-          "title": "El mercado pone a prueba a Caputo: dato clave que define futuro del dólar",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdG0yZzVYTktlTURrdFRWTWRBeTkzdlppUl9reHJGR2dNZlNGb3QxbWxzaE85VFR6OHoxLTlmVm44TDV2Mno1UlpKUlFBaFBGblVOaVhFenVLMkZnRDVJX3BpUnpndko0WWwxeGhOWUFvYnNNVVlESkRvLWVfZ3VVT3NSRkNlaUxkQXBhVGdrUXg4MFlrTFFJajI1VEhnY0dINTI3YjhidG56eFE2OEVFNDVhRFRINnVU0gG-AUFVX3lxTE9RS2NySl9TMERtYS1VMFF2T3VKT1Q3MEwxN1NNQlRZWUNHQ2RPQWZoMWZsME1EMUw5N1I2UU8xQjU3OUZUX3VZMVkwcFJSN08tMzh3WHI4Nm52QlloUk5NSk9FYXRBS3FYOUlaSEtrZEg1Y1pXeXlEaEdnWko2Z0hJNVRfc1NZUWxEc05kQlFBcDVTcHVCVmJrX1NfYWNfMXNGT21MSW9kZ2tLUmFXRl94ZVUtY19sT0pJUWxPYkE?oc=5",
-          "published": "Mon, 23 Nov 2026 08:00:00 GMT"
+          "title": "Argentina en recesión: el riesgo país supera los 1.100 puntos y el dólar quiebra su récord nominal",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNDhkVVE1bnVOc2FrMHdzemhCYmtLR0JBRjlWWElpUk0taEU5SGM2TjNjcUFQczAzTEx6THE4QkVmeWVXQXFJc0R6SU5sUWFTdVREdkRXMkFIaXNDME5XUEFpYWMwTzZodVY3bzhKajU2QmU4LUxNZUpGaExHcURBeU1WTzBUb1ZpOFVJMGZVNnhIcnRia25rbWJKbFB6SjFMeHFhNmlpRHR2QzNHV3VPWkZ0WmMyNFFNbFE3UlhsZHhxMWtnNXB2S19DcEduVWprVlJUZENFUXYzZnFKaGJkVnYzcmkwSmFiX3ZyYkNOTQ?oc=5",
+          "published": "Wed, 25 Nov 2026 08:00:00 GMT"
         },
         {
           "title": "Dólar en Argentina: las claves que mira el mercado para diciembre",
@@ -280,13 +280,13 @@
           "published": "Wed, 02 Dec 2026 08:00:00 GMT"
         },
         {
-          "title": "Salvador Di Stefano: \"Me tiene podrido el dólar, hay que dolarizar la economía\"",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRFQ3WFRaQkhsRmlQYXdndjZ2UGF3NXNTQ0wwZDZKajJhUXhHaTNxbjZtQnJyeFhpbVMyMGFmcUVUWHk5aU5iaS12YjVIZS1JZjlvbDRFN1FwWWd1ZDNqTHpXQWJqbXh6NVZFNWNxcUd4MHhnN1VXZGZtcnB1ZjBEWDlUSmlNYmxBNmVoUTJlV0h1Q3djLUZFUnhIb3NaRW1mZE9obnlTVQ?oc=5",
-          "published": "Fri, 20 Nov 2026 08:00:00 GMT"
+          "title": "El mercado pone a prueba a Caputo: dato clave que define futuro del dólar",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdG0yZzVYTktlTURrdFRWTWRBeTkzdlppUl9reHJGR2dNZlNGb3QxbWxzaE85VFR6OHoxLTlmVm44TDV2Mno1UlpKUlFBaFBGblVOaVhFenVLMkZnRDVJX3BpUnpndko0WWwxeGhOWUFvYnNNVVlESkRvLWVfZ3VVT3NSRkNlaUxkQXBhVGdrUXg4MFlrTFFJajI1VEhnY0dINTI3YjhidG56eFE2OEVFNDVhRFRINnVU0gG-AUFVX3lxTE9RS2NySl9TMERtYS1VMFF2T3VKT1Q3MEwxN1NNQlRZWUNHQ2RPQWZoMWZsME1EMUw5N1I2UU8xQjU3OUZUX3VZMVkwcFJSN08tMzh3WHI4Nm52QlloUk5NSk9FYXRBS3FYOUlaSEtrZEg1Y1pXeXlEaEdnWko2Z0hJNVRfc1NZUWxEc05kQlFBcDVTcHVCVmJrX1NfYWNfMXNGT21MSW9kZ2tLUmFXRl94ZVUtY19sT0pJUWxPYkE?oc=5",
+          "published": "Mon, 23 Nov 2026 08:00:00 GMT"
         }
       ]
     }
   },
-  "updated_at": "2026-12-16 22:34",
-  "updated_date": "2026-12-16"
+  "updated_at": "2026-12-17 02:04",
+  "updated_date": "2026-12-17"
 }
