@@ -1,5 +1,4 @@
 fecha,reservas,tc_mayorista,tc_minorista,badlar,tasa_adelanto_cc,base_monetaria,depositos,creditos,m2_privado,prestamos_priv,inflacion_mensual,inflacion_interanual,rem_inflacion,tasa_pases_terceros,tamar,compras_usd_bcra,depositos_usd,m2_transaccional,cer,prestamos_usd
-2024-12-21,,,,,,,,,125.4,,,,,,,,,,511.58724159137,
 2024-12-22,,,,,,,,,124.5,,,,,,,,,,511.97878077895,
 2024-12-23,32688.0,1055.07,1027.75,32.0,38.17,28371966.0,17268563.0,2077289.0,123.6,52386550.0,,,,35.269,34.3125,124.7,31484.0,46145511.68,512.37061962791,10555.0
 2024-12-24,,,,,,,,,122.5,,,,,,,,,,512.76275836758,
@@ -730,3 +729,4 @@ fecha,reservas,tc_mayorista,tc_minorista,badlar,tasa_adelanto_cc,base_monetaria,
 2026-12-19,,,,,,,,,,,,,,,,,,,891.55972361946,
 2026-12-20,,,,,,,,,,,,,,,,,,,891.98802282511,
 2026-12-21,,1652.6,1627.8935,,,,,,,,,,,,,,,,892.41652778278,
+2026-12-22,,,,,,,,,,,,,,,,,,,892.8452385913,
