@@ -103,19 +103,19 @@
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
       "type": "forex",
-      "price": 1.0708931684494019,
-      "prev": 1.070297122001648,
-      "change_pct": 0.05568981131512269,
-      "date": "2026-12-24"
+      "price": 1.0705492496490479,
+      "prev": 1.067463755607605,
+      "change_pct": 0.28904906843292255,
+      "date": "2026-12-25"
     },
     {
       "symbol": "USDBRL=X",
       "name": "USD/BRL",
       "type": "forex",
-      "price": 5.64739990234375,
-      "prev": 5.658199787139893,
-      "change_pct": -0.19087139377242995,
-      "date": "2026-12-24"
+      "price": 5.642000198364258,
+      "prev": 5.645199775695801,
+      "change_pct": -0.05667784061988495,
+      "date": "2026-12-25"
     },
     {
       "symbol": "^TNX",
@@ -139,60 +139,60 @@
       "symbol": "ARGT",
       "name": "ARGT ETF",
       "type": "ar",
-      "price": 73.88999938964844,
+      "price": NaN,
       "prev": 73.43000030517578,
-      "change_pct": 0.6264457068785179,
+      "change_pct": NaN,
       "date": "2026-12-24"
     }
   ],
   "fear_greed": {
-    "value": 13,
+    "value": 15,
     "label": "Extreme Fear",
-    "timestamp": "1798070400"
+    "timestamp": "1798156800"
   },
   "news": {
     "mercados_us": {
       "label": "Mercados EE.UU.",
       "items": [
         {
-          "title": "With a year-end rally in sight, what's in store for markets this January?",
-          "link": "https://finance.yahoo.com/video/with-a-year-end-rally-in-sight-whats-in-store-for-markets-this-january-181947763.html?.tsrc=rss",
-          "published": "Thu, 24 Dec 2026 18:19:47 +0000"
+          "title": "Fidelity Survey Shows Americans Are Bullish on the Stock Market for 2027",
+          "link": "https://www.fool.com/investing/2026/12/24/fidelity-survey-shows-americans-are-bullish-on-the-stock-market-for-2027/?.tsrc=rss",
+          "published": "Fri, 25 Dec 2026 01:05:02 +0000"
         },
         {
-          "title": "2 Fantastic Dividend Stocks to Buy Ahead of 2027 and Hold Forever",
-          "link": "https://www.fool.com/investing/2026/12/24/2-fantastic-dividend-stocks-to-buy-ahead-of-2027-and-hold-forever/?.tsrc=rss",
-          "published": "Thu, 24 Dec 2026 20:20:02 +0000"
+          "title": "The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As Fed Rate-Hike Bets Hold Firm",
+          "link": "https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-sticky-inflation-keeps-treasuries-boxed-in-this-week-as-fed-rate-hike-bets-hold-firm/cNdN1JlRaJv?.tsrc=rss",
+          "published": "Fri, 25 Dec 2026 00:22:28 +0000"
         },
         {
-          "title": "The Stock Market's 3 Biggest Risks Heading Into 2027 -- and How Investors Can Prepare",
-          "link": "https://www.fool.com/investing/2026/12/24/the-stock-market-s-3-biggest-risks-heading-into-2027-and-how-investors-can-prepare/?.tsrc=rss",
-          "published": "Thu, 24 Dec 2026 20:10:01 +0000"
+          "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus",
+          "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH?.tsrc=rss",
+          "published": "Thu, 24 Dec 2026 23:48:01 +0000"
         },
         {
-          "title": "Gabelli Funds’ Justin Bergner Thinks Santa Rally Came Earlier This Year, Forecasts Range-Bound S&P 500 In Early 2027",
-          "link": "https://stocktwits.com/news-articles/markets/equity/gabelli-funds-justin-bergner-thinks-santa-rally-came-earlier-this-year-forecasts-range-bound-s-and-p-500-in-early-2027/cNdlPb6RaJq?.tsrc=rss",
-          "published": "Thu, 24 Dec 2026 19:41:47 +0000"
+          "title": "BC-Select Stock Indices",
+          "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223013167.html?.tsrc=rss",
+          "published": "Thu, 24 Dec 2026 22:30:13 +0000"
         },
         {
-          "title": "Nasdaq Announces Mid-Month Open Short Interest Positions in Nasdaq Stocks as of Settlement Date December 15, 2026",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-announces-mid-month-open-192200515.html?.tsrc=rss",
-          "published": "Thu, 24 Dec 2026 19:22:00 +0000"
+          "title": "Rithm (RITM) Exceeds Market Returns: Some Facts to Consider",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/rithm-ritm-exceeds-market-returns-221504588.html?.tsrc=rss",
+          "published": "Thu, 24 Dec 2026 22:15:04 +0000"
         },
         {
-          "title": "Investors feel holiday cheer, but how long will the good times last?",
-          "link": "https://www.cbsnews.com/news/2027-stock-market-forecast-ai-risks/?.tsrc=rss",
-          "published": "Thu, 24 Dec 2026 19:20:07 +0000"
+          "title": "Annaly Capital Management (NLY) Exceeds Market Returns: Some Facts to Consider",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/annaly-capital-management-nly-exceeds-221504288.html?.tsrc=rss",
+          "published": "Thu, 24 Dec 2026 22:15:04 +0000"
         },
         {
-          "title": "Stocks Climb in Shortened Session as Markets Continue Year-End Rally",
-          "link": "https://www.ibtimes.com/us-stocks-rise-china-trade-truce-extension-3811286?.tsrc=rss",
-          "published": "Thu, 24 Dec 2026 19:02:12 +0000"
+          "title": "BlackRock (BLK) Outperforms Broader Market: What You Need to Know",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/blackrock-blk-outperforms-broader-market-221503310.html?.tsrc=rss",
+          "published": "Thu, 24 Dec 2026 22:15:03 +0000"
         },
         {
-          "title": "Stocks rise on US-China trade truce in thin pre-Christmas trade",
-          "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-street-022051354.html?.tsrc=rss",
-          "published": "Thu, 24 Dec 2026 18:47:52 +0000"
+          "title": "Garmin (GRMN) Laps the Stock Market: Here's Why",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/garmin-grmn-laps-stock-market-221503715.html?.tsrc=rss",
+          "published": "Thu, 24 Dec 2026 22:15:03 +0000"
         }
       ]
     },
@@ -205,9 +205,9 @@
           "published": "Wed, 23 Dec 2026 21:02:15 GMT"
         },
         {
-          "title": "Stock Market News, Dec. 23, 2026: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSENkZ3J2TXNkSndMbWg0UmdoZVJ6Ym14WlBOOUdaOGxrNXZUckNSMXJjVUt1WmEzbnhNVlFpOUZuQXl4SS1TbTdLNllRemszWnZVVTY2V2M5SlA2azJ3RktGb1JXQ3V4R3czUHRqMXNPVnBHazE3Y3R3MDF1OGcyZ3YyRTFLMkE?oc=5",
-          "published": "Thu, 24 Dec 2026 00:28:00 GMT"
+          "title": "Great Investing Expectations Are Boosting America’s Economy",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMkp6U3RtZTFOWlozeWhkOGdlOFdhRTdsRmpNdUxFTEliVmltclBnMEdxeGprdVBlaHVNUFpFTjVLRHZHOU5ESXVwU19kVXVvNFNMVGNteFVucTJ4aEUwWmlUdmN1dDB2ZHZtMzJualdMZjZ3RWtCTWx6N2RkcmtZNUpZZnJVQi1hQ2hMdURDWkc2VEtSeEJ2WXl0Q3haVl9xUTc2Xw?oc=5",
+          "published": "Wed, 23 Dec 2026 11:31:00 GMT"
         },
         {
           "title": "Stock market mixed as investors assess key economic data (COMP:IND)",
@@ -225,11 +225,6 @@
           "published": "Wed, 23 Dec 2026 14:31:00 GMT"
         },
         {
-          "title": "Great Investing Expectations Are Boosting America’s Economy",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMkp6U3RtZTFOWlozeWhkOGdlOFdhRTdsRmpNdUxFTEliVmltclBnMEdxeGprdVBlaHVNUFpFTjVLRHZHOU5ESXVwU19kVXVvNFNMVGNteFVucTJ4aEUwWmlUdmN1dDB2ZHZtMzJualdMZjZ3RWtCTWx6N2RkcmtZNUpZZnJVQi1hQ2hMdURDWkc2VEtSeEJ2WXl0Q3haVl9xUTc2Xw?oc=5",
-          "published": "Wed, 23 Dec 2026 11:31:00 GMT"
-        },
-        {
           "title": "Will the Stock Market Crash in 2027? Here's What the Data Suggests Will Happen.",
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMUxUWlB6VUFZcDQyYldrQVVPVUl2NlduVUZRaUJYb0ZrYklzSEhZQjVUN0Rva2o3cWEzRWVSM3U4bTlkcWFNYmlSNDJ3eGx4U21QRkxKWWFNRDhkVHRMTENyMmtRWnN5N2tFajlmNE5CMnJTR3l2U2pTTDBRVEtLRzcteG5uS1Y4Uk00cWNsLXMtYlU2SjI0eGx3?oc=5",
           "published": "Tue, 22 Dec 2026 10:35:01 GMT"
@@ -238,6 +233,11 @@
           "title": "The AI Economy: 3 Trends Shaping Markets and Businesses",
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUTFJUWNMRG9lZDFKSEhXS3hGNVR2N0UwcjNOZ2E3T2kxUUtBYWFhUGVCQmZmaXREcGRrVVRLZWdEVnoxVG5uOWFqWkJUU2VFWDhzSDhOZHVTQkhzRFJVTTl2Tkw0ZVJNOEZLSVJoc2lENk90MkZMTXJkZFlha0hiOTItdm5UYlVPMnVQWTVtTHotdw?oc=5",
           "published": "Mon, 21 Dec 2026 16:49:00 GMT"
+        },
+        {
+          "title": "Consumers Turn a Tad Gloomy Ahead of Christmas | Economy | U.S. News",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZGl4UTNUWm03V3lXY1JoaDNLc09FNHVZdFBvbUhTYXVsWURHblBSdEVXWVkwRUhjRU82b3VXcXFJR29qbFVkRzh3c0JPYVFPdnREdkxyTmFjTTNRNHYzSkM0NEkxUDV5M2x5b25LZXA4a25hYWlJYTFtUmtjX0JFLXo4a3VkX29RMy1wNlBzMjVLZjFjY3ZwbWFPQ01iUUxXVjl6LQ?oc=5",
+          "published": "Tue, 22 Dec 2026 16:13:00 GMT"
         }
       ]
     },
@@ -265,9 +265,9 @@
           "published": "Thu, 26 Nov 2026 14:18:29 GMT"
         },
         {
-          "title": "Recesión técnica, pico del riesgo país, dólar en alza y acciones en rojo: por qué se complicó el frente económico de la Argentina",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPSHJITV9QaHozdHNsOWU1d2pEcnkzRWtoUEhlQm40eWlwd1FaTmp5TDl1cTJMbGNFRUlDbjl0OVJDc05FY0REUlh5UHI5U2UtdlI2T2dIZm9Tam1uOFJTanE1djZWcVA0dkxESzVHSjZrQVNJSkxRYTBwVGNsWDdtUTZ0SlNkT1ZIeHJscDNjVlFOdVFRbFJYLVlOUmduVlRoLWU0VjNQYkQxd3QtRDFFaXJtMHJTV3NUbjYtQ3JoRmh6N3Y4X1pIeU1yLXN4RGpDTDJEWk82U2FlTVlMOGZIQVVnQlBFdVB0SkxiM2UyWWdONmJyNXNua1pidTRVVEly0gGbAkFVX3lxTE8yWUk1dlByYUlPQXJNell6MEJ4SGszTzBPT1B3cWRoM1Z2Wmk3dURiY0lhSFZmV0p2RjBldjRQWGFkUlplTWNMT2JiUXBPd2lvVWpQQjZOVUFXZjU3MEY3QU5PMEVBeW5LYmt6NGtHWHBoSUVPdHcxX1F0a1pfY2F6amRNbWJ0bkNDQU5tMFlMMi1TOXdDeGFtZThvbTFtTll3Y3p0d213MExSWEJBZHQ4Y2dUVXdIQ0oxSnlhUU0wbHcwSkY1dDE2Ri1lai1wSTlGR2loRkY0R2dYa1FBUU10V01TckNIZ1YxcTJwTnZMSXdCS1pGOHdWT0FGOTZkcGdmSWZKUVViVU5vbDU4VEdMXzNDNF9qRkNsek0?oc=5",
-          "published": "Thu, 26 Nov 2026 08:00:00 GMT"
+          "title": "Dólar hoy, dólar blue hoy: a cuánto cotiza este miércoles 2 de diciembre",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeXFPOC1DVVdJSkFTV2xsWWFXVEt0eVpjYUFXY2hsNWVOYlhNczJMbnlXQ0ZTNVYxX2UwcGI4MDJWNGNkTVAzLWRZUWFhYkl5S1czYk5wdUFKQ0FvQUl0SXRkX3A4cWJVa2tGbzYzVC0xb3JLNUVUMFdvZTEyR0dxM29rR0I3Q2VJWGtQRGc0X2JoeXJ2N3h6Q0RiZTdDeldxaXhTY284WU5uYW5hb3J2bk10QlhhYUtxZ3hMTEUtWDRuV1kzWExPddIBzgFBVV95cUxNNjJnUWhncGNybER6MWprN3dRcGs0SVdndDk1UEhsWWxNamlONTV3eUNiX29heUdtWXdVWVVxeFNyTFBBWG5PMzFaRDNSUXBKZVlqX21UR3FPVVNKeU80aTRWTXExaDR3WURaSGlNSGJnZEQwemw1b0dTeDN2T2FiY2NRWG5WSV9pZHplZk1YWUZSUFBWcEFWTTZlU084Y2VLSkdkYWxIajE5MDJpS2R4YVBPZ1BrNFh3Z3IyU1dmQ3JWaFFyZlFiNV8ydm1mQQ?oc=5",
+          "published": "Wed, 02 Dec 2026 10:08:24 GMT"
         },
         {
           "title": "Dólar: el mercado proyecta $1.639 a fin de diciembre y $1.673 para enero",
@@ -275,18 +275,18 @@
           "published": "Thu, 03 Dec 2026 08:00:00 GMT"
         },
         {
+          "title": "Recesión técnica, pico del riesgo país, dólar en alza y acciones en rojo: por qué se complicó el frente económico de la Argentina",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPSHJITV9QaHozdHNsOWU1d2pEcnkzRWtoUEhlQm40eWlwd1FaTmp5TDl1cTJMbGNFRUlDbjl0OVJDc05FY0REUlh5UHI5U2UtdlI2T2dIZm9Tam1uOFJTanE1djZWcVA0dkxESzVHSjZrQVNJSkxRYTBwVGNsWDdtUTZ0SlNkT1ZIeHJscDNjVlFOdVFRbFJYLVlOUmduVlRoLWU0VjNQYkQxd3QtRDFFaXJtMHJTV3NUbjYtQ3JoRmh6N3Y4X1pIeU1yLXN4RGpDTDJEWk82U2FlTVlMOGZIQVVnQlBFdVB0SkxiM2UyWWdONmJyNXNua1pidTRVVEly0gGbAkFVX3lxTE8yWUk1dlByYUlPQXJNell6MEJ4SGszTzBPT1B3cWRoM1Z2Wmk3dURiY0lhSFZmV0p2RjBldjRQWGFkUlplTWNMT2JiUXBPd2lvVWpQQjZOVUFXZjU3MEY3QU5PMEVBeW5LYmt6NGtHWHBoSUVPdHcxX1F0a1pfY2F6amRNbWJ0bkNDQU5tMFlMMi1TOXdDeGFtZThvbTFtTll3Y3p0d213MExSWEJBZHQ4Y2dUVXdIQ0oxSnlhUU0wbHcwSkY1dDE2Ri1lai1wSTlGR2loRkY0R2dYa1FBUU10V01TckNIZ1YxcTJwTnZMSXdCS1pGOHdWT0FGOTZkcGdmSWZKUVViVU5vbDU4VEdMXzNDNF9qRkNsek0?oc=5",
+          "published": "Thu, 26 Nov 2026 08:00:00 GMT"
+        },
+        {
           "title": "Los efectos de la suba del dólar en la Argentina y en Brasil: uno por uno, los principales impactos",
           "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORE1UVHY1d1dyNEM0N0xvMTJ1dG04R00wSWhuMFlpYjVwTTFNTC1oaDU2bWlNMGlXTHNud05aRTRjLUtTNkppZHpKcEtvSzB4bzF6VjNvTG1ycWZ4STF4QXZUT0FvdUdJNFBXOHNFT3BwUGR2OXhvQ1o3cWt4SmE3Vl91eUZxemotT0tQaEFiaW1zVDVoU1JqbWZsbmJhM01VSkJhMThsSzAyblhydTVUYndmazBOTFNYYUVUMGlDNTVpM0tXbGRqbDlsY1hfYWJwZUVISlEzbWhlZTFJYVJ2UA?oc=5",
           "published": "Tue, 24 Nov 2026 08:00:00 GMT"
-        },
-        {
-          "title": "Dólar, deuda y caída de la actividad: qué mira el mercado de cara a las elecciones de 2027",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVXhocXo2NGs0bTVEVVRuZDBJa0RzTzhEVVgtYnhOaWZmS09hV09FWm1vTy1abm5Uc0lDNUZ5YkNoeGxkSENoRXFIMWFZWU03TGs3TFZZcGN6NFVHWlo4WjJyMGtuSmQwMDBXcVlSSDdfaVB3V0otWjFkUVlELUcxQVRRXzlqdmlESnNaQ25VLThLZjFDU3pndk9PSVFwZHV3UlNCM0Z2OEd5ZVdOZ2E3elhVUC1BVUxvRGRrM1lXUWZDbWd2YXlDQnAwZ3hZdWZ6cGFxa2FXSVRkTzFxR1Ewdm1NVjdUS0xPQU5pUdIB-wFBVV95cUxNTXhyMHFfbVJMZ0NWMnQ2NGtRSDZnNEllZEk5bktUNldWcnlyb1IxNXV5dFhnVHo4bVhzSlRfNENrYmZTTXFmYU9haV9zQy1pdEczc1UwcGIxT3BfTDRfMEk3VGFkYzlNcVVFbEVfUXk1UWFPbDBmYkM1cW9vYkt1Ym9RaTVqV3dPTVJkb1FEcjl5OTdjNHRxSDNJUlFaeDhScWdJa25FOVJRbFd4Mnprc1pZNW5kYmQ2RjIyTzg1WE52NDNqcFFoSGFwc3VNeDE0U3ZyQUY0aFYtaEN1QXdMMEJjdnRaMWgtcEJnMVlZaEFFRWpjV2xiSVE3Zw?oc=5",
-          "published": "Sat, 28 Nov 2026 08:00:00 GMT"
         }
       ]
     }
   },
-  "updated_at": "2026-12-24 20:28",
-  "updated_date": "2026-12-24"
+  "updated_at": "2026-12-25 02:02",
+  "updated_date": "2026-12-25"
 }
