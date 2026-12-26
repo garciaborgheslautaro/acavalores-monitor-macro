@@ -103,19 +103,19 @@
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
       "type": "forex",
-      "price": 1.0715816020965576,
-      "prev": 1.067463755607605,
-      "change_pct": 0.3857598412424542,
-      "date": "2026-12-25"
+      "price": 1.067463755607605,
+      "prev": null,
+      "change_pct": null,
+      "date": "2026-12-24"
     },
     {
       "symbol": "USDBRL=X",
       "name": "USD/BRL",
       "type": "forex",
-      "price": 5.64739990234375,
-      "prev": 5.645199775695801,
-      "change_pct": 0.03897340635173609,
-      "date": "2026-12-25"
+      "price": 5.645199775695801,
+      "prev": null,
+      "change_pct": null,
+      "date": "2026-12-24"
     },
     {
       "symbol": "^TNX",
@@ -148,16 +148,16 @@
   "fear_greed": {
     "value": 15,
     "label": "Extreme Fear",
-    "timestamp": "1798156800"
+    "timestamp": "1798243200"
   },
   "news": {
     "mercados_us": {
       "label": "Mercados EE.UU.",
       "items": [
         {
-          "title": "Three of 2025’s Best S&P 500 Stocks Doubled Again in 2026",
-          "link": "https://247wallst.com/investing/2026/12/25/three-of-2025s-best-sp-500-stocks-doubled-again-in-2026/?.tsrc=rss",
-          "published": "Fri, 25 Dec 2026 20:02:34 +0000"
+          "title": "This Equal-Weight S&P 500 ETF Received $16.5 Billion of New Investor Money in 2026. Should You Buy It in 2027?",
+          "link": "https://www.fool.com/investing/2026/12/25/this-equal-weight-s-and-p-500-etf-received-usd16-5-billion-of-new-investor-money-in-2026-should-you-buy-it-in-2027/?.tsrc=rss",
+          "published": "Fri, 25 Dec 2026 23:50:01 +0000"
         },
         {
           "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
@@ -165,34 +165,34 @@
           "published": "Fri, 25 Dec 2026 18:32:33 +0000"
         },
         {
-          "title": "Did the Santa Rally Come Early? The S&P 500 Is Up 6.6% Since Dec. 15.",
-          "link": "https://www.fool.com/investing/2026/12/25/did-the-santa-rally-come-early-the-s-and-p-500-is-up-6-6-since-dec-15/?.tsrc=rss",
-          "published": "Fri, 25 Dec 2026 17:20:02 +0000"
+          "title": "Merry Christmas to All: How Last Year’s Hottest Options Plays Stack Up Now",
+          "link": "https://www.barchart.com/story/news/9439267/merry-christmas-to-all-how-last-years-hottest-options-plays-stack-up-now?.tsrc=rss",
+          "published": "Fri, 25 Dec 2026 18:30:03 +0000"
         },
         {
-          "title": "Here’s Why Did Parnassus Investments Exited Marsh & McLennan (MRSH) Despite Rebound",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/why-did-parnassus-investments-exited-150408955.html?.tsrc=rss",
-          "published": "Fri, 25 Dec 2026 15:04:08 +0000"
+          "title": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
+          "link": "https://www.fool.com/investing/2026/12/25/if-invest-usd300-month-in-vanguard-morningstar-growth-etf-in-january-2027-what-history-says-have-25-years/?.tsrc=rss",
+          "published": "Fri, 25 Dec 2026 22:25:01 +0000"
         },
         {
-          "title": "Procter & Gamble (PG) Struggled to Accelerate Sales Despite Price Increases",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-pg-struggled-accelerate-150126289.html?.tsrc=rss",
-          "published": "Fri, 25 Dec 2026 15:01:26 +0000"
+          "title": "Why Cleveland-Cliffs Stock Surged This Week",
+          "link": "https://www.fool.com/coverage/market-movers/2026/12/25/why-cleveland-cliffs-stock-surged-this-week/?.tsrc=rss",
+          "published": "Fri, 25 Dec 2026 18:40:29 +0000"
         },
         {
-          "title": "Strong Execution and Market Share Expansion Position TJX Companies (TJX) for Long-Term Growth",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/strong-execution-market-share-expansion-145848996.html?.tsrc=rss",
-          "published": "Fri, 25 Dec 2026 14:58:48 +0000"
+          "title": "Warren Buffett Said This Is the Best Investment for Most People, and It Could Turn $500 per Month Into $1.7 Million",
+          "link": "https://www.fool.com/investing/2026/12/25/warren-buffett-said-this-is-the-best-investment-for-most-people-and-it-could-turn-usd500-per-month-into-usd1-7-million/?.tsrc=rss",
+          "published": "Fri, 25 Dec 2026 19:50:02 +0000"
         },
         {
-          "title": "Why Does Parnassus See Waste Management (WM) as an Increasingly Attractive Buying Opportunity?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/why-does-parnassus-see-waste-145202846.html?.tsrc=rss",
-          "published": "Fri, 25 Dec 2026 14:52:02 +0000"
+          "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It’s Dragging the Whole Market Down",
+          "link": "https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/?.tsrc=rss",
+          "published": "Fri, 25 Dec 2026 21:02:45 +0000"
         },
         {
-          "title": "Nobody Brags About Owning a Trash Company, but Waste Management Turned $1,000 Into More Than $3,500 in a Decade",
-          "link": "https://247wallst.com/investing/2026/12/25/nobody-brags-about-owning-a-trash-company-but-waste-management-turned-1000-into-more-than-3500-in-a-decade/?.tsrc=rss",
-          "published": "Fri, 25 Dec 2026 20:05:30 +0000"
+          "title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
+          "link": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/?.tsrc=rss",
+          "published": "Fri, 25 Dec 2026 20:32:44 +0000"
         }
       ]
     },
@@ -210,24 +210,9 @@
           "published": "Wed, 23 Dec 2026 21:02:15 GMT"
         },
         {
-          "title": "Great Investing Expectations Are Boosting America’s Economy",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMkp6U3RtZTFOWlozeWhkOGdlOFdhRTdsRmpNdUxFTEliVmltclBnMEdxeGprdVBlaHVNUFpFTjVLRHZHOU5ESXVwU19kVXVvNFNMVGNteFVucTJ4aEUwWmlUdmN1dDB2ZHZtMzJualdMZjZ3RWtCTWx6N2RkcmtZNUpZZnJVQi1hQ2hMdURDWkc2VEtSeEJ2WXl0Q3haVl9xUTc2Xw?oc=5",
-          "published": "Wed, 23 Dec 2026 11:31:00 GMT"
-        },
-        {
-          "title": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
-          "published": "Tue, 22 Dec 2026 22:05:38 GMT"
-        },
-        {
           "title": "Stock market mixed as investors assess key economic data (COMP:IND)",
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZjZydzFaSmQtb2cxaDF1emZtTnRfYWFaVEMzLU9Kc0FuZTIzc0M0M1FNUzFIMjhfT20xNUdLenNrQk1VV25RNUtuNTZUS2Fob3ZRUktnVHRsRE4wOXBUNHlWOUh6TzR2WXlNOExTYVprTlFOOEhRZFp6dnJKalFTcDNvOGYxZUUw?oc=5",
           "published": "Wed, 23 Dec 2026 14:31:00 GMT"
-        },
-        {
-          "title": "Consumers Turn a Tad Gloomy Ahead of Christmas | Economy | U.S. News",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZGl4UTNUWm03V3lXY1JoaDNLc09FNHVZdFBvbUhTYXVsWURHblBSdEVXWVkwRUhjRU82b3VXcXFJR29qbFVkRzh3c0JPYVFPdnREdkxyTmFjTTNRNHYzSkM0NEkxUDV5M2x5b25LZXA4a25hYWlJYTFtUmtjX0JFLXo4a3VkX29RMy1wNlBzMjVLZjFjY3ZwbWFPQ01iUUxXVjl6LQ?oc=5",
-          "published": "Tue, 22 Dec 2026 16:13:00 GMT"
         },
         {
           "title": "Stock market mixed as investors assess key economic data",
@@ -235,9 +220,24 @@
           "published": "Wed, 23 Dec 2026 14:31:00 GMT"
         },
         {
-          "title": "News of the day: Next Bank of Canada governor, stock market predictions, tackling holiday costs, data breaches and more",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6X2RROXp2MEV0YW9IeVlMd3p0UTVPaXJoSXFwR1RoTW9mdjkyaUJ0SmFOSFNDNHY1SGgzSDllRzM2azJnQzZxYU5LQTg1WnNBcU1xZUxHOVFBRUUteDBQajh0NkNZek1WaWxlRzZUdnJQZ0lCM0tmYWt5bVp3TEE?oc=5",
-          "published": "Thu, 24 Dec 2026 22:07:22 GMT"
+          "title": "Market Volatility Crashes U.S. Consumer Confidence Recovery",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNmFYdVpSenJfZ2d0Y0wzemVrSWhPYXAxN1gzeGI0WS1fcmdrMjFobUp0Q3N1bS1GMkJaVEd0TTFFc3JmeEJpb2dvZ2pKbFRkQTNtTlByYm9XbU1vTkdwZjY0X0h1cXhiSXVUcXJ3cVZfLTc4bHhGZDlmVjd6NlpTMGNaOFdBY2htcG5XNVhKZnJPYXZwMkRFeXF4WF9acTgwRVNkSjlIdkJxUUpf?oc=5",
+          "published": "Tue, 22 Dec 2026 16:29:00 GMT"
+        },
+        {
+          "title": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
+          "published": "Tue, 22 Dec 2026 22:05:38 GMT"
+        },
+        {
+          "title": "Consumers Turn a Tad Gloomy Ahead of Christmas | Economy | U.S. News",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZGl4UTNUWm03V3lXY1JoaDNLc09FNHVZdFBvbUhTYXVsWURHblBSdEVXWVkwRUhjRU82b3VXcXFJR29qbFVkRzh3c0JPYVFPdnREdkxyTmFjTTNRNHYzSkM0NEkxUDV5M2x5b25LZXA4a25hYWlJYTFtUmtjX0JFLXo4a3VkX29RMy1wNlBzMjVLZjFjY3ZwbWFPQ01iUUxXVjl6LQ?oc=5",
+          "published": "Tue, 22 Dec 2026 16:13:00 GMT"
+        },
+        {
+          "title": "The stock market is not the economy. Or is it?",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUktVMXdfQU1BRHBlM2p5eWx3VFE5TFdKOXVwVGlQeXptUHJzSmtfN1NEcG1IdHVTbDhEdlZGM1JQZUN1WWI4MnBIX2czOXVSa05ZTVFpY2dVQmZwR0tzcFlIUU41d3ZKN3FlSmtoTWRBVkd5LUZ6SjVEQnFlTy1XSzBTelZqR2JnU2MwNkhoZExGV2tVOHZfWElYeXRRYi1H?oc=5",
+          "published": "Fri, 18 Dec 2026 21:31:00 GMT"
         }
       ]
     },
@@ -270,14 +270,14 @@
           "published": "Tue, 24 Nov 2026 08:00:00 GMT"
         },
         {
-          "title": "Qué puede pasar con el dólar en Argentina: las señales políticas y económicas que mira el mercado",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ2dyNDB5T2gwYl9uRFVEeDFiZTZEdlVVb2NrTVlnamttVlNSQ0JzaW9NTnpnajc0ZkFIdlhZTWh3SHBGeHgxLWxqSFRwbFVDd0ZET29ySTBDbEhGSkx2ekszRFJYbEVEVXpQcGNQYTVaQW14bl9GbV9MSXM0clJSQ19Kc1JITkhYRFU0dWxIbnpMV190dmhSY0M0dWFRdWs2RzMzeXdraGhCUHBFcHJRU25UWkNVdV9IZ050QUl5Y00wZEQ3eGNR0gHMAUFVX3lxTFBwSFFFVU9CNzY2amRwN0lhMHNDZ1BwWUY0cElpLU1JRlNGMDJ4X3owYS1DQzJGU0J2MExTS0dFdGNWOVY0YWVfREd3NVU4Mmc3cG1NS01QQ1YzZEJaLUdzVDVldERhdm96Q3NsV09kcTdMaS1LcDZ2T2pwSXBnZ3loZFlnM3Jmc1RMam96Z2hTVm1oUF81NXozOUJkRjdPamtQNnJPVklDWl9VM1hPU0JINVlGS2YwdXJ6NjVCS0Q1VUlVeUxVRUtCN3VMSw?oc=5",
-          "published": "Thu, 26 Nov 2026 14:18:29 GMT"
-        },
-        {
           "title": "Recesión, dólar y deuda: las tres preocupaciones que condicionan el rumbo de la economía argentina",
           "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZURoOVduR1p2Nk0tNnU3YWxMVms4NW9mLVk1elBleWtjaUM4a2J0bER3XzJsSEhyMXpiYld0OUhCc011ZEhFZjg4QndIdTdVcy10SGhObE5KX0JEd2k3eGZaY1VZZlBUVllNX085Y0tyc1FMYWdGQWl1RHM3b2FmU0U5WTgzdXNRRTk1RjhULU12bHVQSUZZUlgyaWtTQTNuc28wNEtXM0lVdzlsMi11Y3hMSEFWUXcySDRSenpnX3FWaC1hVXByUlUxRXpLM0FWY3JEYkV5YUnSAfMBQVVfeXFMTjBiRlY5SVNsaGU2TVc5am1tTzhkU09XR282MXFuYmdKaF82czBGMlBGakJldUs2OVQta2xLWjNiSXdDd1R4YkVZV1cxOXlOMFR1ZlJ2NnJVOVdMUGtRNWZ1djJ3UUNRLUdkWUpqZEVmNTRRN292dmVWTVNiazlLMG5EUDMzMndOWnhRWEpnNGVwYlRaVk5jaTNoY1lSZWU5LVNDbE9GNkdEREx3Wm5QVTNmOVZGV1AtaEdIVjdISy00QXNFQk5fUExTdmNzS0NQQm1BRVZjbDRZZk55SDd5TVZkWWFBelZXTUgzc09hU0RMb05J?oc=5",
           "published": "Wed, 25 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Qué puede pasar con el dólar en Argentina: las señales políticas y económicas que mira el mercado",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ2dyNDB5T2gwYl9uRFVEeDFiZTZEdlVVb2NrTVlnamttVlNSQ0JzaW9NTnpnajc0ZkFIdlhZTWh3SHBGeHgxLWxqSFRwbFVDd0ZET29ySTBDbEhGSkx2ekszRFJYbEVEVXpQcGNQYTVaQW14bl9GbV9MSXM0clJSQ19Kc1JITkhYRFU0dWxIbnpMV190dmhSY0M0dWFRdWs2RzMzeXdraGhCUHBFcHJRU25UWkNVdV9IZ050QUl5Y00wZEQ3eGNR0gHMAUFVX3lxTFBwSFFFVU9CNzY2amRwN0lhMHNDZ1BwWUY0cElpLU1JRlNGMDJ4X3owYS1DQzJGU0J2MExTS0dFdGNWOVY0YWVfREd3NVU4Mmc3cG1NS01QQ1YzZEJaLUdzVDVldERhdm96Q3NsV09kcTdMaS1LcDZ2T2pwSXBnZ3loZFlnM3Jmc1RMam96Z2hTVm1oUF81NXozOUJkRjdPamtQNnJPVklDWl9VM1hPU0JINVlGS2YwdXJ6NjVCS0Q1VUlVeUxVRUtCN3VMSw?oc=5",
+          "published": "Thu, 26 Nov 2026 08:00:00 GMT"
         },
         {
           "title": "Alerta por el dólar: cae 40% el volumen de operaciones, crece la brecha cambiaria y preocupa el derrumbe del real - El Economista",
@@ -287,6 +287,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-25 20:24",
-  "updated_date": "2026-12-25"
+  "updated_at": "2026-12-26 01:59",
+  "updated_date": "2026-12-26"
 }
