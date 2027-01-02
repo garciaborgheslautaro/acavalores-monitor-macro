@@ -49,19 +49,19 @@
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
       "type": "forex",
-      "price": 1.0551862716674805,
-      "prev": 1.059714913368225,
-      "change_pct": -0.4273452834923949,
-      "date": "2027-01-01"
+      "price": 1.059714913368225,
+      "prev": null,
+      "change_pct": null,
+      "date": "2026-12-31"
     },
     {
       "symbol": "USDBRL=X",
       "name": "USD/BRL",
       "type": "forex",
-      "price": 5.705399990081787,
-      "prev": 5.716599941253662,
-      "change_pct": -0.19591980000298617,
-      "date": "2027-01-01"
+      "price": 5.716599941253662,
+      "prev": null,
+      "change_pct": null,
+      "date": "2026-12-31"
     },
     {
       "symbol": "^TNX",
@@ -92,14 +92,24 @@
     }
   ],
   "fear_greed": {
-    "value": 19,
+    "value": 12,
     "label": "Extreme Fear",
-    "timestamp": "1798761600"
+    "timestamp": "1798848000"
   },
   "news": {
     "mercados_us": {
       "label": "Mercados EE.UU.",
       "items": [
+        {
+          "title": "Should You Sell Your Stocks When the Market Is Shaky? Here's What 100 Years of History Suggest.",
+          "link": "https://www.fool.com/investing/2027/01/01/should-you-sell-your-stocks-when-the-market-is-shaky-here-s-what-100-years-of-history-suggest/?.tsrc=rss",
+          "published": "Sat, 02 Jan 2027 00:50:02 +0000"
+        },
+        {
+          "title": "Every major Wall Street S&P 500 price target for 2027",
+          "link": "https://www.thestreet.com/investing/wall-street-sp-500-price-targets-2027-goldman-sachs-jp-morgan-morgan-stanley-more?.tsrc=rss",
+          "published": "Fri, 01 Jan 2027 21:50:35 +0000"
+        },
         {
           "title": "Why Critical Metals Stock Rocketed 27% Higher This Week",
           "link": "https://www.fool.com/coverage/market-movers/2027/01/01/why-critical-metals-stock-rocketed-27-higher-this-week/?.tsrc=rss",
@@ -109,6 +119,11 @@
           "title": "The S&P 500 Just Fell 4 Months in a Row to End the Year. That Hasn't Happened Since 1941",
           "link": "https://www.fool.com/investing/2027/01/01/the-s-and-p-500-just-fell-4-months-in-a-row-to-end-the-year-that-hasn-t-happened-since-1941/?.tsrc=rss",
           "published": "Fri, 01 Jan 2027 20:12:24 +0000"
+        },
+        {
+          "title": "5 Consumer Stocks With Standout Options Setups for Early 2027",
+          "link": "https://www.barchart.com/story/news/9506946/5-consumer-stocks-with-standout-options-setups-for-early-2027?.tsrc=rss",
+          "published": "Fri, 01 Jan 2027 18:30:03 +0000"
         },
         {
           "title": "Worried That the Market Is Overvalued? History Says This Is the Smartest Long-Term Move.",
@@ -124,21 +139,6 @@
           "title": "How Much Risk is AI Market Concentration Posing?",
           "link": "https://www.kiplinger.com/investing/tech-stocks/how-much-risk-is-ai-market-concentration-posing?.tsrc=rss",
           "published": "Fri, 01 Jan 2027 18:00:00 +0000"
-        },
-        {
-          "title": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/moderna-easily-best-p-500-170614114.html?.tsrc=rss",
-          "published": "Fri, 01 Jan 2027 17:06:14 +0000"
-        },
-        {
-          "title": "If a Bear Market Strikes in 2027, Avoid Making This Costly Mistake",
-          "link": "https://www.fool.com/investing/2027/01/01/if-a-bear-market-strikes-in-2027-avoid-making-this-costly-mistake/?.tsrc=rss",
-          "published": "Fri, 01 Jan 2027 17:05:01 +0000"
-        },
-        {
-          "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
-          "link": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/?.tsrc=rss",
-          "published": "Fri, 01 Jan 2027 15:50:02 +0000"
         }
       ]
     },
@@ -151,24 +151,14 @@
           "published": "Fri, 01 Jan 2027 05:00:00 GMT"
         },
         {
-          "title": "2027's AI outlook is the outlook for the whole economy",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ob1licUVqM3haN0dqX2d4Q0s1N2NiQ1k0WlhsRXUtMXRwS3hhUmtuMnhvZEI0SzZNQkNENXZnZE5KMXZPcHpGZGZOZGUxcDdQaXh2S3FZbV9yektveDBSV0ljU1Z0VWM?oc=5",
-          "published": "Fri, 01 Jan 2027 11:31:25 GMT"
-        },
-        {
           "title": "Prediction: A $1.5 Trillion Bubble Will Burst in 2027 and Bring President Donald Trump's Bull Market to a Screeching Halt",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbnVwaERRQUNidlN3US02R2c4UnI2RmxmUTZIYTZLN05xNG5lblVwS1VqLVNteklHUlhTbF9jUFNqX2huU1ZKVXBrV3dqaGJIVmpjUUlGcndWcUFFaXREMHllRE5sN0NibXo0bGVHZl8yMEpBNXJIQy1OTFJHTlRoSnRfdlBFM0RuSUU5bXB6bEFGVUswUmlpbGtqUQ?oc=5",
           "published": "Thu, 31 Dec 2026 01:31:48 GMT"
         },
         {
-          "title": "Stocks are a cushion, not a spending spree, Fed economist finds (SP500)",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWmpiclE5RjZ2T2JWbV9WS0gycG5wc3NXQ0pHWThlbzBwa0cwWTRQWk9MUGN5SHlJdHZqdnF1cXhGMnFlVmhaWDBzMzBHblJuTXpnQmxrLWxlTmRmUVVUVjhUT09aR2dncFhNTUsyck5PVGQxMXRLY2pFYy1fTWNYTC0zckhJLXVlWmw1SHR1WGNSajNZMFpzWHRKaFJKa0VG?oc=5",
-          "published": "Fri, 01 Jan 2027 14:00:43 GMT"
-        },
-        {
-          "title": "The Gap Between Rich and Poor Is Narrowing. What It Means for the Market.",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rZHZ3aUZKRUtHT3kyVDNxd3ZvZF9OS0VvSlRVME5NbVN2T2VpaDE0OXE3U3BmOHItcXNJSzh0aXJiTHNOYlJ0R1BBSld3OEFXNlFNOEpqS3NjMHM4QmpBWjJ1dHB6WDFOMzR2WW5vOFVqNzNIbmJnTGFsa3lIUQ?oc=5",
-          "published": "Thu, 31 Dec 2026 10:30:00 GMT"
+          "title": "Investment Outlook 2027: Stock Market Forecast for the Next 6 Months - U.S. News",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aVG5DUW56S0xlWmpKa0UxNHJfdlNsN0piNmswbFNfQ051QXJXTkN4cm5sN2NQazluejdpTEl5YVJqR2l5eHpjeVRxT29EYjNXNkZQY19ieXZsYlBCdy1reXNhYjEyYlhEU05nMTBDbXc1bEJaMHc?oc=5",
+          "published": "Thu, 31 Dec 2026 19:54:00 GMT"
         },
         {
           "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
@@ -176,14 +166,24 @@
           "published": "Thu, 31 Dec 2026 18:43:00 GMT"
         },
         {
+          "title": "The Gap Between Rich and Poor Is Narrowing. What It Means for the Market.",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rZHZ3aUZKRUtHT3kyVDNxd3ZvZF9OS0VvSlRVME5NbVN2T2VpaDE0OXE3U3BmOHItcXNJSzh0aXJiTHNOYlJ0R1BBSld3OEFXNlFNOEpqS3NjMHM4QmpBWjJ1dHB6WDFOMzR2WW5vOFVqNzNIbmJnTGFsa3lIUQ?oc=5",
+          "published": "Thu, 31 Dec 2026 10:30:00 GMT"
+        },
+        {
+          "title": "2027's AI outlook is the outlook for the whole economy",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ob1licUVqM3haN0dqX2d4Q0s1N2NiQ1k0WlhsRXUtMXRwS3hhUmtuMnhvZEI0SzZNQkNENXZnZE5KMXZPcHpGZGZOZGUxcDdQaXh2S3FZbV9yektveDBSV0ljU1Z0VWM?oc=5",
+          "published": "Fri, 01 Jan 2027 11:42:20 GMT"
+        },
+        {
           "title": "Will the stock market crash at last in 2027?",
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbXIyMEFoTzVMOTZWQzRMLUVqVGRZU3hKY18xZWJFQUhrenRKc0lIaUlmMnplUllCcTVDTUpGWE1oUVpLVlBmMnlHb3o3eFgtLVpMRTM0OW9QU3ZZSzM3d3YxTW5Ub2poRVZzZ1VNRFNSd2VYZktFUldtOHhLdFN5elhyb3BzMHhKNkMtNllWc0piQnpiY2hCbFFURGlPRGlGOXpzQg?oc=5",
           "published": "Tue, 29 Dec 2026 17:53:05 GMT"
         },
         {
-          "title": "Investment Outlook 2027: Stock Market Forecast for the Next 6 Months",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aVG5DUW56S0xlWmpKa0UxNHJfdlNsN0piNmswbFNfQ051QXJXTkN4cm5sN2NQazluejdpTEl5YVJqR2l5eHpjeVRxT29EYjNXNkZQY19ieXZsYlBCdy1reXNhYjEyYlhEU05nMTBDbXc1bEJaMHc?oc=5",
-          "published": "Thu, 31 Dec 2026 19:54:00 GMT"
+          "title": "Swiss stock market winners and losers of 2026",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZnpFWldGdHZmYTBJbXBXaUx2SXg3RDFQeWNiaDlxdW9PT3JiSGxHUi02Z3NGalJBNUZPUHNXcEVyR3FsOGw1ZHN4NUVuZ21vdk9RTzRzS2M3ZElGYXYxRnpaR3J1aHNDRzhoZjhMVHhIRjh2a25TeExaSDNnOV9jMmlpck9XUVF2UWhjRTFOLVRMRWgxZjZOTUhGUXlCZ1AxSXVzcG1KVQ?oc=5",
+          "published": "Wed, 30 Dec 2026 12:57:17 GMT"
         }
       ]
     },
@@ -211,6 +211,11 @@
           "published": "Fri, 04 Dec 2026 08:00:00 GMT"
         },
         {
+          "title": "Bajó el dólar: el mercado cree que el Gobierno salió a intervenir y Caputo le da más \"poder de fuego\" al BCRA para controlarlo",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcm5pYlpjV3ltNmxyVmhBN0dVcUdaUVp2dWp6RWdiZGhsMU9Zd0JvcGlzcF91LW9fXzRMOHRmeHp4dzBYc0JEbGZlRkppaTJkRlMzc2ZCU1c3WG0zYjN5WDYxZ2haazgyQzhHNG03M3RFQ3Y0Z1JNaGhuZkNQN0liaVlDR3U2WHd5Vjh1UFZoeE5xcXg0RHlBcjZjNlRnUldPcmZmc2hCa2RKcmhmZ0JQUnBWRDg1VWJJeXlUaFpfOHRNOUhjeUM0cnB2Z2hQOTRHMUdUVg?oc=5",
+          "published": "Thu, 26 Nov 2026 08:00:00 GMT"
+        },
+        {
           "title": "El Banco Central publicó las nuevas proyecciones económicas: el mercado estima una inflación del 1,8% para noviembre y un dólar a $2.028 para diciembre de 2027",
           "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPcC1iZDVxbUw4VmV1clpXdUhISlZVWnpaUTdTZ3pnU0NJREJ5MmZBUzNIalpXOTlLVGlfRHpmRUlUS2gwdDc5TEhYbXFMbklpMWZRVTBhc2s3Qmk4S2lHM0VBRWNpVWx3VExoc2dsTnUxaktLN3NBY3NmMGdzS19jU3Fkdzl3clRxYnEyREFMOE0tLVd2d2VjempJeGVHelNaMnBmOV93TTlybWIwaEMzWnIyN2pTUDRiSm1OeDZORHZyc29LejgzTGZrR2hPc01ISkRBczROSWY3ZVVuOE1pR0k2ay12U3Zpd3dwakVEczY1SlZ2ZUJWSHdhLTJjQnlTaHRQMWt0UldUelplUkpqem9mdkt4bkxQR2lB?oc=5",
           "published": "Mon, 07 Dec 2026 08:00:00 GMT"
@@ -224,15 +229,10 @@
           "title": "Alerta por el dólar: cae 40% el volumen de operaciones, crece la brecha cambiaria y preocupa el derrumbe del real - El Economista",
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaVBuSFBWZkJSR0g4OW9XMlpULU5FeXM5STBDRHprWmFBbFNVN0hBV1NHNFp2NjUzTHhhS0c4S1RlZDFsNlkwaW1TeDBkVlpiVXZFdDhTT1gwajU1NXhqaGtWTE5UYUlFSFViV1NIbTkyZXZmdFdyT2hVSkU3Wjl4enJlbzVaaFhhTldsNktVNC1IY1NPWmhJVEFQeVo4ZlRoUTBvRXZDQnlfd0JuSS1ESjU5XzJscTUzUDV2TVBRYURaSlphTEtTMtIBzgFBVV95cUxNWXBZVDBPd09UYmFKbHU4amN6Mk0yOXJxdGNhVEpIV2V6Z3QwNkkzWjRlcHVqYVBxSXV4aUY4STNCTV9ZR2lyRVBoNXRqaGNGZl9rOURFbkdJMENUNjNRZXhTTk5OTHFwcVlwelJXZFN3M2hpVkNhMHdVWWltbWpfN2xjOVNqNUEzRGNXVTJnZGxYT293cVRpOVdaX2VhWjI3VGtwLXJNUW5EeDVlMGVfbThpQ2NUVlgtM2RsVkVMS2d0WnNQWmxFSnZMSFMzUQ?oc=5",
           "published": "Thu, 19 Nov 2026 08:00:00 GMT"
-        },
-        {
-          "title": "El mercado recalcula: qué proyecta para el dólar, la economía, la inflación y el récord que entusiasma al Gobierno",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObjdVWWp1dUdrRlpFUGF0NGFXTjdpdGtXZ2g2bUk4U2RYVmxZNHZNRXdtVEItYVFyVlhQd3F5Njk4MFBEWjhQcDBhWE9qMDM3aS1tRU85Z1FZTnZJbkIzY2hiZUFuaEpxZlRDQm1WU3MxVmlaNnFKUnBDTzFlNkNUWkg3TWhfZlZWLXg5N0N5ZHpmYkE4aHNlSF9kSmZwR01SVldsRWVZUEpsMUpjWVJYekJxVWs0TUdZbjQtSVJ5VEZvcWgtTlVObS1kMF9OQmVUYVdETFc1eEttRVhicGc5RG9oc1ZscVdwR1Vv0gGGAkFVX3lxTE03NGt6eFkxSXlFVVh5eVpkTkI5Mnp2VVVOZU1XdzhSSlFhbWxZQk12VlVPZ1dKQTJxU0hDbUtwT1Q4YV9OS3pKbVE5bWtFZk1yay1mU2o0OHBFSWdlM0JhRGZuLTNNVk5heUZIWFllZ1BZdXI4THhqN1dYZXQyVUhEU29SMVRHME9lUjdqdFlHOUdadzlJN3ZyNjBUaXRlX0tfWlRCaEpEVHkxNGpfcGNuNDZwMnpDZ1NBbjBmNXAxd1hnZ2JkY0NvaGRmVWwwcHFYQXQ0UFozaEx5Q1l5MTNRY1Q1MUNXYTBsTlNBTGRRSWMtRW1sMVM2b1k5Y0N3ME8tdE5DRFE?oc=5",
-          "published": "Thu, 03 Dec 2026 08:00:00 GMT"
         }
       ]
     }
   },
-  "updated_at": "2027-01-01 21:35",
-  "updated_date": "2027-01-01"
+  "updated_at": "2027-01-02 02:22",
+  "updated_date": "2027-01-02"
 }
